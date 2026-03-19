@@ -1,0 +1,43 @@
+parameters:
+  currencyrate.cache_ttl: 3600
+
+services:
+  _defaults:
+    public: true
+
+  currencyrate.api_client:
+    class: TechMate\Module\CurrencyRate\Service\NbpCurrencyRateApiClient
+
+  TechMate\Module\CurrencyRate\Service\CurrencyRateApiClientInterface:
+    alias: currencyrate.api_client
+
+  currencyrate.cache:
+    class: TechMate\Module\CurrencyRate\Service\CurrencyRateCache
+
+  TechMate\Module\CurrencyRate\Service\CurrencyRateCacheInterface:
+    alias: currencyrate.cache
+
+  currencyrate.repository:
+    class: TechMate\Module\CurrencyRate\Repository\CurrencyRateRepository
+
+  TechMate\Module\CurrencyRate\Repository\CurrencyRateRepositoryInterface:
+    alias: currencyrate.repository
+
+  currencyrate.command.sync_handler:
+    class: TechMate\Module\CurrencyRate\CommandHandler\SyncCurrencyRatesHandler
+    arguments:
+      - '@currencyrate.api_client'
+      - '@currencyrate.repository'
+      - '@currencyrate.cache'
+
+  currencyrate.query.history_handler:
+    class: TechMate\Module\CurrencyRate\QueryHandler\GetCurrencyRatesHistoryHandler
+    arguments:
+      - '@currencyrate.repository'
+      - '@currencyrate.cache'
+      - '%currencyrate.cache_ttl%'
+
+  currencyrate.query.product_prices_in_currencies_handler:
+    class: TechMate\Module\CurrencyRate\QueryHandler\GetProductPricesInCurrenciesHandler
+    arguments:
+      - '@currencyrate.repository'

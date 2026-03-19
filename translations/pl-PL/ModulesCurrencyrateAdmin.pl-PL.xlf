@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="currencyrate" source-language="en" target-language="pl-PL" datatype="plaintext">
+    <body>
+      <trans-unit id="currency_rate">
+        <source>Currency rate</source>
+        <target>Kurs waluty</target>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Displays current and historical currency rates from NBP API.</source>
+        <target>Wyświetla bieżące i historyczne kursy walut z API NBP.</target>
+      </trans-unit>
+      <trans-unit id="settings_updated">
+        <source>Settings updated.</source>
+        <target>Ustawienia zapisane.</target>
+      </trans-unit>
+      <trans-unit id="cache_ttl_min">
+        <source>Cache TTL must be at least 60 seconds.</source>
+        <target>Cache TTL musi wynosić co najmniej 60 sekund.</target>
+      </trans-unit>
+      <trans-unit id="rates_synced">
+        <source>Rates synced successfully.</source>
+        <target>Kursy zsynchronizowane pomyślnie.</target>
+      </trans-unit>
+      <trans-unit id="sync_failed">
+        <source>Sync failed: %s</source>
+        <target>Synchronizacja nie powiodła się: %s</target>
+      </trans-unit>
+      <trans-unit id="settings">
+        <source>Settings</source>
+        <target>Ustawienia</target>
+      </trans-unit>
+      <trans-unit id="cache_ttl_seconds">
+        <source>Cache TTL (seconds)</source>
+        <target>Cache TTL (sekundy)</target>
+      </trans-unit>
+      <trans-unit id="cache_ttl_desc">
+        <source>Time to live for cached rates (minimum 60).</source>
+        <target>Czas życia cache kursów (minimum 60).</target>
+      </trans-unit>
+      <trans-unit id="save">
+        <source>Save</source>
+        <target>Zapisz</target>
+      </trans-unit>
+      <trans-unit id="sync_rates">
+        <source>Sync rates</source>
+        <target>Synchronizuj kursy</target>
+      </trans-unit>
+      <trans-unit id="fetch_30_days">
+        <source>Fetch last 30 days from NBP</source>
+        <target>Pobierz ostatnie 30 dni z NBP</target>
+      </trans-unit>
+      <trans-unit id="last_sync">
+        <source>Last sync: %s</source>
+        <target>Ostatnia synchronizacja: %s</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

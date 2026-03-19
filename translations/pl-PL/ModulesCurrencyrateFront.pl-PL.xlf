@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="currencyrate" source-language="en" target-language="pl-PL" datatype="plaintext">
+    <body>
+      <trans-unit id="price_in_other_currencies">
+        <source>Price in other currencies</source>
+        <target>Cena w innych walutach</target>
+      </trans-unit>
+      <trans-unit id="base_price_format">
+        <source>Base: %s %s</source>
+        <target>Bazowa: %s %s</target>
+      </trans-unit>
+      <trans-unit id="currency_rates">
+        <source>Currency rates</source>
+        <target>Kursy walut</target>
+      </trans-unit>
+      <trans-unit id="currency_rates_last_30_days">
+        <source>Currency rates (last 30 days)</source>
+        <target>Kursy walut (ostatnie 30 dni)</target>
+      </trans-unit>
+      <trans-unit id="date">
+        <source>Date</source>
+        <target>Data</target>
+      </trans-unit>
+      <trans-unit id="currency">
+        <source>Currency</source>
+        <target>Waluta</target>
+      </trans-unit>
+      <trans-unit id="rate_pln">
+        <source>Rate (1 unit = X PLN)</source>
+        <target>Kurs (1 jednostka = X PLN)</target>
+      </trans-unit>
+      <trans-unit id="rate">
+        <source>Rate</source>
+        <target>Kurs</target>
+      </trans-unit>
+      <trans-unit id="rates_pagination">
+        <source>Rates pagination</source>
+        <target>Stronicowanie kursów</target>
+      </trans-unit>
+      <trans-unit id="previous">
+        <source>Previous</source>
+        <target>Poprzednia</target>
+      </trans-unit>
+      <trans-unit id="page_of">
+        <source>Page %s of %s</source>
+        <target>Strona %s z %s</target>
+      </trans-unit>
+      <trans-unit id="next">
+        <source>Next</source>
+        <target>Następna</target>
+      </trans-unit>
+      <trans-unit id="no_rate_data">
+        <source>No rate data. Sync rates in module configuration.</source>
+        <target>Brak danych kursów. Zsynchronizuj kursy w konfiguracji modułu.</target>
+      </trans-unit>
+      <trans-unit id="currency_rate_service_unavailable">
+        <source>Currency rate service is not available.</source>
+        <target>Usługa kursów walut jest niedostępna.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,68 @@
+.page-currencyrate .page-header {
+  margin-bottom: 1rem;
+}
+
+.page-currencyrate .currencyrate-card .table thead th a:hover {
+  text-decoration: underline;
+}
+
+.page-currencyrate .table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767px) {
+  .page-currencyrate .table-labeled thead {
+    display: none;
+  }
+  .page-currencyrate .table-labeled tbody tr {
+    display: block;
+    margin-bottom: 0.75rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+  }
+  .page-currencyrate .table-labeled tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0.75rem;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+  .page-currencyrate .table-labeled tbody td:last-child {
+    border-bottom: none;
+  }
+  .page-currencyrate .table-labeled tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    margin-right: 0.5rem;
+  }
+}
+
+.currencyrate-product-prices {
+  margin-top: 1rem;
+  padding: 1rem 0;
+}
+
+.currencyrate-product-prices h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.currencyrate-product-table {
+  max-width: 280px;
+}
+
+.currencyrate-footer-link {
+  margin: 0.25rem 0;
+}
+
+.currencyrate-footer-rates-link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.currencyrate-footer-rates-link:hover {
+  color: #fff;
+  text-decoration: underline;
+  opacity: 0.9;
+}

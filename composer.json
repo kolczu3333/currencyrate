@@ -1,0 +1,24 @@
+{
+    "name": "techmate/currencyrate",
+    "description": "PrestaShop module for currency rates and history (non-commercial, recruitment purposes only)",
+    "type": "prestashop-module",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Kamil Kołcz",
+            "email": "kamil.kolcz@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "TechMate\\Module\\CurrencyRate\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "support": {
+        "source": "https://github.com/kolczu3333/currencyrate.git",
+        "docs": "https://github.com/kolczu3333/LICENSE.md"
+    }
+}
